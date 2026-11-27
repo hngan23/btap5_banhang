@@ -1,0 +1,23 @@
+table {
+    border-collapse: collapse;
+    width: 560px;
+}
+
+th, td {
+    border: 1px solid #888;
+    padding: 6px 8px;
+}
+
+input[type="number"] {
+    width: 70px;
+}
+
+.actions {
+    margin-top: 10px;
+}
+
+@media print {
+    .no-print {
+        display: none;
+    }
+}
